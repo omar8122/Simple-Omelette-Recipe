@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 16px;
+    font-family: "outfit", sans-serif;
+}
+
+
+.container{
+    margin-top: 40p auto;   
+    background-color: white;
+    width: 50%;
+    padding: 40px;
+    border-radius: 16px;
+    margin: 40px 0;
+    overflow: hidden;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;     
+}
+
+.head-text{
+    font-family: "Young Serif", sans-serif;
+    font-weight: 500;
+    padding: 20px 0;
+}
+
+.main{
+    color: hsl(24, 5%, 18%);
+
+}
+
+.describe-recipe{
+    color: hsl(332, 51%, 32%);
+    font-weight: 400;
+    font-family: "outfit", sans-serif;
+    padding-bottom: 40px;
+}
+
+.preparation-container{
+    padding: 16px 16px;
+    background-color: hsl(0, 56%, 98%);
+    border-radius: 6px;
+}
+
+.preparation-heading {
+    color: hsl(332, 51%, 32%);
+    font-family: "outfit", sans-serif;
+    font-size: 20px;
+    padding-bottom: 12px;
+}
+
+.preparation-points{
+    padding-left: 32px;
+}
+
+.preparation-time{
+    padding-left: 10px;
+    padding-bottom: 10px;
+    font-family: "outfit", sans-serif;
+}
+
+#ingredients-heading, #instruction-heading, #nutrition-heading{
+    color: hsl(30, 10%, 34%);
+    font-size: 30px;
+    font-family: "Young Serif", sans-serif;
+    padding-bottom: 18px;
+    font-weight: 500;
+
+}
+.ingredients-point, .recipe-instruction {
+    padding-left: 30px;
+}
+
+.ingredients-list, .recipe-instruction{
+    padding-left: 20px;
+    padding-bottom: 10px;
+    color: hsl(30, 10%, 34%);
+    font-family: "outfit", sans-serif;
+}
+
+.line-space{
+    margin: 15px 0;
+}
+
+.instruction-number{
+    padding-left: 30px;
+}
+
+.nutrition-value{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition-value tr{
+    padding-left: 10px;
+}
+
+.nutrition-value td{
+    padding: 12px 0;
+    padding-left: 30px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-text{
+    color: hsl(30, 10%, 34%);
+    padding-bottom: 20px;
+}
+
+.bold-text{
+    color: hsl(30, 10%, 34%);
+    font-weight: bold;
+}
+
